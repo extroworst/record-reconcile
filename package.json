@@ -4,8 +4,19 @@
   "description": "Reconcile JSON Lines exports by a stable record key",
   "type": "module",
   "exports": "./index.js",
-  "bin": { "record-reconcile": "./cli.js" },
-  "files": ["index.js", "cli.js", "examples"],
-  "scripts": { "test": "node --test" },
-  "engines": { "node": ">=22" }
+  "bin": {
+    "record-reconcile": "./cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
 }
